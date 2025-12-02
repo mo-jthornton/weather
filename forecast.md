@@ -2,7 +2,7 @@
 
 ## Today
 
-Cloudy with a chance of rain.
+Not at all cloudy with a chance of rain.
 
 ## Tomorrow
 
