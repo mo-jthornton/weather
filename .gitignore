@@ -1,0 +1,4 @@
+# Our gitignore file
+*.png
+data/
+*~
